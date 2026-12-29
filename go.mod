@@ -3,15 +3,15 @@ module github.com/go-external-config/consul
 go 1.26.2
 
 require (
-	github.com/go-errr/go v1.0.14
-	github.com/go-external-config/go v1.0.44
-	github.com/go-jang/go v1.0.4
+	github.com/go-errr/go v1.0.17
+	github.com/go-external-config/go v1.0.52
+	github.com/go-jang/go v1.0.10
 	github.com/hashicorp/consul/api v1.34.4
 )
 
 require (
 	github.com/armon/go-metrics v0.4.1 // indirect
-	github.com/expr-lang/expr v1.17.8 // indirect
+	github.com/expr-lang/expr v1.18.2 // indirect
 	github.com/fatih/color v1.19.0 // indirect
 	github.com/go-viper/mapstructure/v2 v2.5.0 // indirect
 	github.com/hashicorp/errwrap v1.1.0 // indirect
@@ -23,7 +23,7 @@ require (
 	github.com/hashicorp/go-rootcerts v1.0.2 // indirect
 	github.com/hashicorp/golang-lru v1.0.2 // indirect
 	github.com/hashicorp/serf v0.10.4 // indirect
-	github.com/magiconair/properties v1.18.11 // indirect
+	github.com/magiconair/properties v1.19.0 // indirect
 	github.com/mattn/go-colorable v0.1.15 // indirect
 	github.com/mattn/go-isatty v0.0.24 // indirect
 	github.com/mitchellh/go-homedir v1.1.0 // indirect
